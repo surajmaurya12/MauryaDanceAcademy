@@ -5,6 +5,7 @@ import {
   useLocation,
 } from "react-router-dom";
 import { useEffect } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
@@ -80,6 +81,7 @@ function App() {
           </Routes>
         </div>
       </div>
+      <Analytics />
     </Router>
   );
 }
